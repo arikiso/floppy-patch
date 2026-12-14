@@ -1,1 +1,1 @@
-ignore its just an ass repo
+ignore its just an useless repo
